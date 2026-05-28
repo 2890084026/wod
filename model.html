@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>方舟：生存进化 | 私人公益服 - 长期开荒·公平养老</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background: #0a0a0a;
+            color: #fff;
+            background-image: url('./方舟生存进化私人服务器宣传网页.png');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            line-height: 1.6;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.75);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 25px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff9800;
+            text-shadow: 0 0 10px rgba(255, 152, 0, 0.5);
+        }
+
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .nav a:hover {
+            color: #ff9800;
+        }
+
+        .hero {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(255, 152, 0, 0.7);
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            color: #eee;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 40px;
+            background: #ff9800;
+            color: #000;
+            font-weight: bold;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(255, 152, 0, 0.4);
+        }
+
+        .btn:hover {
+            background: #e68900;
+            transform: translateY(-3px);
+        }
+
+        .section {
+            padding: 80px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #ff9800;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: rgba(20, 20, 20, 0.8);
+            padding: 35px 25px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 152, 0, 0.2);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #ff9800;
+            box-shadow: 0 0 20px rgba(255, 152, 0, 0.2);
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #ff9800;
+        }
+
+        .feature-card p {
+            color: #ccc;
+        }
+
+        .rules {
+            background: rgba(20, 20, 20, 0.8);
+            padding: 40px;
+            border-radius: 10px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .rules li {
+            margin: 12px 0;
+            font-size: 17px;
+            color: #eee;
+        }
+
+        .tutorial {
+            text-align: center;
+            font-size: 18px;
+            max-width: 900px;
+            margin: 0 auto;
+            line-height: 2;
+        }
+
+        .ip-box {
+            background: #111;
+            padding: 15px 30px;
+            border-radius: 5px;
+            color: #ff9800;
+            font-weight: bold;
+            font-size: 20px;
+            display: inline-block;
+            margin: 20px 0;
+            border: 1px solid #ff9800;
+        }
+
+        .contact {
+            text-align: center;
+            font-size: 20px;
+        }
+
+        footer {
+            padding: 30px 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #888;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .header-wrap {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .nav a {
+                margin: 0 15px;
+            }
+            .hero h1 {
+                font-size: 36px;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="overlay">
+<header>
+    <div class="container header-wrap">
+        <div class="logo">方舟公益服</div>
+        <div class="nav">
+            <a href="#feature">服务器特色</a>
+            <a href="#rule">游戏规则</a>
+            <a href="#join">加入教程</a>
+            <a href="#contact">联系我们</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>方舟：生存进化 · 私人专属服务器</h1>
+        <p>长期稳定开荒 | 无外挂无权限 | 公平养老服 | 低倍率高乐趣 | 活跃社群</p>
+        <a href="#join" class="btn">立即加入服务器</a>
+    </div>
+</section>
+
+<section class="section" id="feature">
+    <div class="container">
+        <h2 class="section-title">🔥 服务器核心特色</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>✅ 长期稳定运营</h3>
+                <p>服务器7×24小时不间断运行，数据定期备份，绝不关服删档，适合长期养老生存。</p>
+            </div>
+            <div class="feature-card">
+                <h3>✅ 新手礼包助力｜VIP赞助通道开放</h3>
+                <p>全新进服玩家免费领取专属新手大礼包，包含基础物资、驯服道具、初始建材，开荒零压力。同时开放正规VIP赞助通道，多款性价比赞助套餐，专属特权、稀有龙、专属道具福利多多，所有赞助透明公开，无暗箱套路，助力玩家轻松生存开荒。</p>
+            </div>
+            <div class="feature-card">
+                <h3>✅ 适中游戏倍率</h3>
+                <p>经验×3、采集×4、孵化×2，保留原版乐趣，拒绝快餐，轻松不肝，新手友好。</p>
+            </div>
+            <div class="feature-card">
+                <h3>✅ 全地图开放</h3>
+                <p>孤岛、畸变、灭绝、创世纪1/2、水晶岛等全地图解锁，自由探索迁徙。</p>
+            </div>
+            <div class="feature-card">
+                <h3>✅ 活跃社群氛围</h3>
+                <p>专属QQ/微信群，管理员在线答疑，玩家组队开荒、交易、团战，拒绝孤单生存。</p>
+            </div>
+            <div class="feature-card">
+                <h3>✅ 定期福利活动</h3>
+                <p>恐龙赛跑、BOSS挑战、建筑大赛，参与即送道具、皮肤、稀有龙种。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="rule">
+    <div class="container">
+        <h2 class="section-title">📜 服务器规则（必看）</h2>
+        <div class="rules">
+            <ul>
+                <li>1. 禁止使用任何外挂、修改器、BUG漏洞，违者永久封禁。</li>
+                <li>2. 禁止恶意抄家、屠萌新、无理由拆家，保护休闲玩家。</li>
+                <li>3. 禁止辱骂、刷屏、广告、引战，文明游戏，友善交流。</li>
+                <li>4. 建筑不得堵路、堵资源点、堵BOSS传送点。</li>
+                <li>5. 支持正常PVP玩法，但禁止守尸、恶意折磨玩家。</li>
+                <li>6. 交易自由，禁止诈骗，违规者将受到惩罚并退回物品。</li>
+                <li>7. 服从管理员管理，不服可申诉，禁止无理闹事。</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="join">
+    <div class="container">
+        <h2 class="section-title">🚀 一键加入服务器</h2>
+        <div class="tutorial">
+            <p><strong>服务器IP：</strong></p>
+            <div class="ip-box">123.123.123.123:27015</div>
+            <p><strong>加入步骤：</strong></p>
+            <p>1. 打开方舟游戏 → 点击【在线加入】</p>
+            <p>2. 底部点击【连接至服务器】</p>
+            <p>3. 输入上方IP地址 → 点击连接</p>
+            <p>4. 首次进入需加载模组，耐心等待即可</p>
+            <br>
+            <a href="#contact" class="btn">不会连接？联系管理员</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <div class="container">
+        <h2 class="section-title">📞 联系我们</h2>
+        <div class="contact">
+            <p>🎮 官方QQ群：123456789</p>
+            <p>👑 管理员微信：Ark_Server</p>
+            <p>📌 服务器问题/建议/申诉，均可随时联系</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>方舟：生存进化 私人公益服 © 2025 长期稳定开荒 | 本服非官方 仅为玩家公益运营</p>
+    </div>
+</footer>
+</div>
+</body>
+</html>
